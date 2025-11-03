@@ -1,0 +1,55 @@
+body{
+    background-color: rgb(6, 6, 129);
+}
+.c{
+    color: white;
+    text-align: center;
+}
+.img{
+    width: 50px;
+    height: 20px;
+}
+.f{
+    text-align: center;
+    background-color: blue;
+   
+}
+table,tr,td,th{
+    border: 1px solid rgb(252, 251, 251);
+    width: 862px;
+    height: 10px;
+    font-size: 10px;
+    border-collapse: collapse ;
+    padding: 10px;
+    text-align: center;
+    color: white;
+    
+}
+.v{
+    color: white;
+}
+.k{
+    background-color: rgb(255, 106, 0);
+}
+.d{
+    background-color: rgb(7, 7, 126);
+}
+.g{
+    color: orange;
+    font-size: 10px;
+}
+.h{
+    text-align: center;
+    font-size: 20px;
+    background-color: rgb(6, 6, 123);
+    border-radius: 5px;
+    width: 120px;
+    height: 120px;
+    
+}
+.n{
+    color: white;
+}
+.o{
+    font-size: 10px;
+}
